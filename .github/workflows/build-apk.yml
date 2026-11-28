@@ -15,7 +15,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip timer-android-project.zip -d project
+          unzip timer-android-project(1).zip -d project
 
       - uses: actions/setup-java@v4
         with:
